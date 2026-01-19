@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard | Farmer Helps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="admin-dashboard.css" />
+</head>
+<body>
+
+  <header>
+    Admin Dashboard - Farmer Helps
+  </header>
+
+  <nav>
+    <a href="adminDashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+    <a href="crop-details.html"><i class="fas fa-seedling"></i> Add Crop</a>
+    <a href="manage-crops.php"><i class="fas fa-list"></i> View Crops</a>
+    <a href="admin_market_price.php"><i class="fas fa-chart-line"></i> Market Price</a>
+    
+    <a href="monitor.php"><i class="fas fa-users"></i> Monitor Users</a>
+    <a href="view-feedback.php"><i class="fas fa-comments"></i> Feedback</a>
+    <a href="logout.php"><i class="fas fa-sign-out-alt"></i> Logout</a>
+  </nav>
+
+  <div class="container">
+    <h2 class="welcome-title">Welcome, Admin 🌿</h2>
+
+    <div class="overview">
+
+      <div class="card" onclick="location.href='crop-details.html'">
+        <i class="fas fa-plus-circle"></i>
+        <h3>Add New Crop</h3>
+        <p>Add cultivation details and images for new crops.</p>
+      </div>
+
+      <div class="card" onclick="location.href='manage-crops.php'">
+        <i class="fas fa-leaf"></i>
+        <h3>Manage Crops</h3>
+        <p>View, update or delete crop guides.</p>
+      </div>
+
+      <div class="card" onclick="location.href='admin_market_price.php'">
+        <i class="fas fa-chart-line"></i>
+        <h3>Market Prices</h3>
+        <p>Set or update current market prices for crops.</p>
+      </div>
+
+      
+
+      <div class="card" onclick="location.href='monitor.php'">
+        <i class="fas fa-users-cog"></i>
+        <h3>Monitor Users</h3>
+        <p>View registered farmer details.</p>
+      </div>
+
+      <div class="card" onclick="location.href='view-feedback.php'">
+        <i class="fas fa-comments"></i>
+        <h3>View Feedback</h3>
+        <p>Read messages and contact from farmers.</p>
+      </div>
+
+      <div class="card" onclick="location.href='logout.php'">
+        <i class="fas fa-sign-out-alt"></i>
+        <h3>Logout</h3>
+        <p>Safely end your admin session.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; 2025 Farmer Helps | Admin Panel
+  </div>
+
+</body>
+</html>

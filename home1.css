@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('8.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #111;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.40);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.logo {
+  height: 60px;
+}
+
+#lang {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 12vh;
+}
+
+.hero h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #000000;
+  text-shadow: 1px 1px #fff;
+}
+
+.hero h2 {
+  font-family: 'Noto Sans Sinhala', sans-serif;
+  font-size: 3.5rem;
+  font-weight: 1000;
+  margin-top: 10px;
+  color: #000000;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn.neon {
+  padding: 10px 70px;
+  font-size: 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #05f711, #05f711);
+  color: #000000;
+  text-decoration: none;
+  box-shadow: 0 8px 15px rgba(0, 128, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn.neon:hover {
+  background: linear-gradient(45deg, #43a047, #81c784);
+  box-shadow: 0 12px 24px rgba(0, 128, 0, 0.4);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farmer Helps - Tomato Cultivation</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+      background-color: #ffcdd2;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header img {
+      height: 50px;
+    }
+
+    .lang-toggle {
+      background: white;
+      border: 2px solid #e53935;
+      padding: 0.4rem 1rem;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      color: #b71c1c;
+    }
+
+    .content {
+      padding: 2rem;
+    }
+
+    h1 {
+      color: #b71c1c;
+      text-align: center;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 2rem;
+      padding: 0 1rem;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      padding: 1.5rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .card img, .card iframe {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+
+    .card h3 {
+      margin: 0.5rem 0;
+      color: #b71c1c;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: #444;
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .view-more-btn {
+      display: inline-block;
+      margin: 6px 4px;
+      padding: 0.5rem 1.2rem;
+      background-color: #e53935;
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      border: none;
+    }
+
+    .view-more-btn:hover {
+      background-color: #c62828;
+      transform: scale(1.05);
+    }
+
+    .lang-en, .lang-si {
+      display: none;
+    }
+     footer {
+      text-align: center;
+      padding: 15px;
+      background: #e8f5e9;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Farmer Helps Logo">
+    <button id="lang-toggle-btn" class="lang-toggle" onclick="toggleLanguage()">
+      Translate to සිංහල
+    </button>
+  </header>
+
+  <div class="content">
+    <h1 class="lang-en">Tomato Cultivation</h1>
+    <h1 class="lang-si">තක්කාලි වගාව</h1>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="tomato.jpg" alt="Growing Tomato">
+        <h3 class="lang-en">How to Grow Tomato</h3>
+        <h3 class="lang-si">තක්කාලි වගා කරන ආකාරය</h3>
+        <p class="lang-en">Use healthy seedlings, plant in sunny spots, water regularly, and stake plants to support growth.</p>
+        <p class="lang-si">සෞඛ්‍යවත් පැළ භාවිතා කරන්න, සුර්යාලෝකය සහිත ස්ථානයක සිටුවන්න, නියමිතව ජලය ලබාදෙන්න සහ පැළට සහය වීමට කොටු භාවිතා කරන්න.</p>
+        <a href="pdfs/tomato-guide-en.pdf" class="view-more-btn lang-en" target="_blank">View PDF (English)</a>
+        <a href="pdfs/tomato-guide-si.pdf" class="view-more-btn lang-si" target="_blank">PDF බලන්න (සිංහල)</a>
+      </div>
+
+      <div class="card">
+        <img src="tomatopests.jpg" alt="Tomato Pests">
+        <h3 class="lang-en">Tomato Pests and Prevention</h3>
+        <h3 class="lang-si">තක්කාලි පළිබෝධ සහ නිරෝධායන</h3>
+        <p class="lang-en">Watch out for whiteflies and hornworms. Use traps and organic sprays to keep them under control.</p>
+        <p class="lang-si">සුදු මැස්සන් සහ කෘමීන්ට වග බලා සිටින්න. පාලනය සඳහා හසුන් සහ ජෛව කෘමිනාශක භාවිතා කරන්න.</p>
+        <a href="pdfs/tomato-pests-en.pdf" class="view-more-btn lang-en" target="_blank">View PDF (English)</a>
+        <a href="pdfs/tomato-pests-si.pdf" class="view-more-btn lang-si" target="_blank">PDF බලන්න (සිංහල)</a>
+      </div>
+
+      <div class="card">
+        <iframe src="tomato.mp4" title="Tomato Cultivation Video" frameborder="0" allowfullscreen></iframe>
+        <h3 class="lang-en">Tomato Cultivation Video Guide</h3>
+        <h3 class="lang-si">තක්කාලි වගා වීඩියෝ මාර්ගෝපදේශය</h3>
+        <p class="lang-en">Learn how to grow tomatoes from seed to harvest, with tips for disease prevention and better yield.</p>
+        <p class="lang-si">බීජ සිට අස්වනු දක්වා තක්කාලි වගාව සහ උසස් ඵලදායීතාවයක් සඳහා උපදෙස් මෙම වීඩියෝවෙන් ලබා ගන්න.</p>
+        <a href="https://youtu.be/example-tomato-en" class="view-more-btn lang-en" download>Transcript (English)</a>
+        <a href="https://youtu.be/example-tomato-si" class="view-more-btn lang-si" download>පරිවර්තනය (සිංහල)</a>
+      </div>
+
+    </div>
+  </div>
+   <footer>
+    © 2025 Farmer Helps. All Rights Reserved.
+  </footer>
+
+  <script>
+    let currentLang = 'en';
+
+    function toggleLanguage() {
+      const enElems = document.querySelectorAll('.lang-en');
+      const siElems = document.querySelectorAll('.lang-si');
+      const toggleBtn = document.getElementById('lang-toggle-btn');
+
+      currentLang = currentLang === 'en' ? 'si' : 'en';
+
+      enElems.forEach(el => el.style.display = currentLang === 'en' ? 'block' : 'none');
+      siElems.forEach(el => el.style.display = currentLang === 'si' ? 'block' : 'none');
+
+      toggleBtn.innerText = currentLang === 'en' ? 'Translate to සිංහල' : 'Translate to English';
+    }
+
+    window.onload = () => toggleLanguage();
+  </script>
+</body>
+</html>

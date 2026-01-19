@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: url('../assets/images/rice-field.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('login.jpg') no-repeat center center/cover;
+
+  }
+  
+  .container {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+  
+  .logo {
+    width: 95px;
+    height: 70px;
+    margin-bottom: 15px;
+  }
+  
+  h2 {
+    margin: 10px 0 20px;
+  }
+  h3 {
+    margin: 10px 0 20px;
+  }
+  
+  .input-group {
+    position: relative;
+    margin-bottom: 15px;
+  }
+  
+  .input-group i {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: #888;
+  }
+  
+  .input-group input{
+    width: 87%;
+    padding: 12px 15px 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  .input-group select {
+    width: 87%;
+    padding: 12px 25px 12px 28px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+  }
+  
+  button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  button:hover {
+    background-color: #218838;
+  }
+  
+  .bottom-link {
+    margin-top: 15px;
+    font-size: 14px;
+  }
+  
+  .bottom-link a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  

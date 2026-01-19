@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ඇතුල්වන්න - Farmer Helps</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="login.css" />
+  <style>
+    body { font-family: 'Noto Sans Sinhala', sans-serif; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="logo.png" alt="ලාංඡනය" class="logo">
+    <h2>ඇතුල්වන්න</h2>
+    <h3>ආයුබෝවන්!</h3>
+    
+    <form action="login-si.php" method="POST">
+      
+
+      <div class="input-group">
+        <i class="fas fa-envelope"></i>
+        <input type="email" name="email" placeholder="ඊමේල් ලිපිනය" required />
+      </div>
+
+      <div class="input-group">
+        <i class="fas fa-lock"></i>
+        <input type="password" name="password" placeholder="මුරපදය" required />
+      </div>
+
+      <button type="submit"><i class="fas fa-sign-in-alt"></i> ඇතුල්වන්න</button>
+    </form>
+
+    <div class="bottom-link">
+      ගිණුමක් නැද්ද? <a href="register-si.html">ලියාපදිංචි වන්න</a>
+    </div>
+  </div>
+</body>
+<script>
+  document.querySelector("form").addEventListener("submit", function (e) {
+    
+    const email = document.querySelector("input[name='email']").value;
+    const password = document.querySelector("input[name='password']").value;
+
+    
+
+    if (!email.trim()) {
+      e.preventDefault();
+      alert("ඊමේල් ලිපිනය අවශ්‍යයි.");
+      return;
+    }
+
+    if (!password.trim()) {
+      e.preventDefault();
+      alert("මුරපදය අවශ්‍යයි.");
+      return;
+    }
+  });
+</script>
+
+</html>

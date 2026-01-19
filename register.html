@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Farmer Helps</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="registration-container">
+        <div class="text-center">
+            <i class="bi bi-person-plus-fill form-icon"></i>
+            <h2 class="mb-4">Create Farmer Account</h2>
+        </div>
+
+        <form id="registrationForm" action="register.php" method="POST">
+            <div class="row g-3">
+                <!-- Full Name -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="text" class="form-control" id="fullName" name="name" 
+                               placeholder="John Doe" required>
+                        <label for="fullName"><i class="bi bi-person me-2"></i>Full Name</label>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="email" class="form-control" id="email" name="email"
+                               placeholder="name@example.com" required>
+                        <label for="email"><i class="bi bi-envelope me-2"></i>Email Address</label>
+                    </div>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="tel" class="form-control" id="phone" name="phone"
+                               placeholder="+94 77 123 4567" pattern="[0-9]{10}" required>
+                        <label for="phone"><i class="bi bi-phone me-2"></i>Phone Number</label>
+                    </div>
+                </div>
+
+                <!-- Location -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <select class="form-select" id="location" name="location" required>
+                            <option value="">Select District</option>
+                             <option>Anuradhapura</option>
+                            <option>Polonnaruwa</option>
+                            <option>Matale</option>
+                            <option>Kandy</option>
+                            <option>Nuwara Eliya</option>
+                            <option>Kegalle</option>
+                            <option>Ratnapura</option>
+                            <option>Badulla</option>
+                            <option>Moneragala</option>
+                            <option>Ampara</option>
+                            <option>Trincomalee</option>
+                            <option>Batticaloa</option>
+                            <option>Colombo</option>
+                            <option>Gampaha</option>
+                            <option>Kalutara</option>
+                            <option>Jaffna</option>
+                            <option>Kilinochchi</option>
+                            <option>Mannar</option>
+                            <option>Mullaitivu</option>
+                            <option>Vavuniya</option>
+                            <option>Kurunegala</option>
+                            <option>Puttalam</option>
+                            <option>Matara</option>
+                            <option>Galle</option>
+                            <option>Hambantota</option>
+                        </select>
+                        <label for="location"><i class="bi bi-geo-alt me-2"></i>District</label>
+                    </div>
+                </div>
+
+                <!-- Password -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="password" class="form-control" id="password" name="password"
+                               placeholder="Password" required minlength="8">
+                        <label for="password"><i class="bi bi-lock me-2"></i>Password</label>
+                    </div>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="col-md-6">
+                    <div class="form-floating">
+                        <input type="password" class="form-control" id="confirmPassword"name="confirmPassword"
+                               placeholder="Confirm Password" required>
+                        <label for="confirmPassword"><i class="bi bi-shield-lock me-2"></i>Confirm Password</label>
+                    </div>
+                </div>
+            </div>
+
+            
+
+           
+
+            <!-- Submit Button -->
+            <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-primary btn-lg">
+                    <i class="bi bi-person-check me-2"></i>Create Account
+                </button>
+            </div>
+
+            <!-- Login Link -->
+            <p class="text-center mt-4">
+                Already have an account? 
+                <a href="login.html" class="text-decoration-none">Login here</a>
+            </p>
+        </form>
+    </div>
+
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

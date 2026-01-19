@@ -1,0 +1,33 @@
+{
+  "nav_home": "Home",
+  "nav_services": "Service",
+  "nav_about": "About Us",
+  "nav_contact": "Contact Us",
+  "welcome": "Welcome, Farmer!",
+  "subtitle": "Empowering Farmers for a Better Tomorrow 🌱",
+  "services_title": "Our Services",
+  "crop_guide": "Crop Guide",
+  "crop_desc": "Step-by-step cultivation instructions tailored to Sri Lankan farming conditions.",
+  "view_guide": "View Guide",
+  "market_price": "Market Price",
+  "market_desc": "Stay updated on the latest crop prices to sell at the best value.",
+  "check_prices": "Check Prices",
+  "gov_subsidies": "Government Subsidies",
+  "subsidies_desc": "Know what subsidies are available and how to apply for them easily.",
+  "learn_more": "Learn More",
+  "new_tech": "New Technology",
+  "tech_desc": "Learn about modern tools and technology in smart agriculture.",
+  "explore_tech": "Explore Tech",
+  "about_title": "About Us",
+  "about_desc": "Our goal at Farmer Helps is to empower and assist farmers by giving them access to trustworthy data, tools, and resources to enhance their farming methods. We provide farmers with up-to-date agricultural knowledge and procedures. Farmer Helps is here to make farming simpler, more efficient, and more sustainable, regardless of your level of experience.",
+  "contact_title": "CONTACT US",
+  "contact_form_title": "Send Us A Message",
+  "send_message": "SEND MESSAGE",
+  "find_us": "FIND US HERE",
+  "extra_info": "This is our additional information for you...",
+  "contact_label": "Contact Us",
+  "localizations": "Localizations",
+  "created_by_desc": "Created By ATI STUDENT | All Rights Are Reserved!"
+
+  
+}

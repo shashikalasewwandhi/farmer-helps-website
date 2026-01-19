@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <title>ලියාපදිංචි වන්න - Farmer Helps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { font-family: 'Noto Sans Sinhala', sans-serif; }
+  </style>
+</head>
+<body>
+  <div class="registration-container">
+    <div class="text-center">
+      <i class="bi bi-person-plus-fill form-icon"></i>
+      <h2 class="mb-4">ලියාපදිංචි වන්න</h2>
+    </div>
+
+    <form id="registrationForm" action="register-si.php" method="POST">
+      <div class="row g-3">
+        <!-- Name -->
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="text" class="form-control" name="name" id="name"
+                   placeholder="නම" required 
+                   oninvalid="this.setCustomValidity('කරුණාකර නම ඇතුළත් කරන්න')" 
+                   oninput="this.setCustomValidity('')">
+            <label for="name"><i class="bi bi-person me-2"></i>නම</label>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="email" class="form-control" name="email" id="email"
+                   placeholder="ඊමේල් ලිපිනය" required
+                   oninvalid="this.setCustomValidity('වලංගු ඊමේල් ලිපිනයක් ලබාදෙන්න')" 
+                   oninput="this.setCustomValidity('')">
+            <label for="email"><i class="bi bi-envelope me-2"></i>ඊමේල්</label>
+          </div>
+        </div>
+
+        <!-- Phone -->
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="tel" class="form-control" name="phone" id="phone"
+                   placeholder="දුරකථන අංකය" pattern="[0-9]{10}" required
+                   oninvalid="this.setCustomValidity('දුරකථන අංකය ඉලක්කම් 10ක් විය යුතුය')" 
+                   oninput="this.setCustomValidity('')">
+            <label for="phone"><i class="bi bi-phone me-2"></i>දුරකථන අංකය</label>
+          </div>
+        </div>
+
+        <!-- District -->
+        <div class="col-md-6">
+          <div class="form-floating">
+            <select class="form-select" name="location" id="location" required
+                    oninvalid="this.setCustomValidity('කරුණාකර දිස්ත්‍රික්කයක් තෝරන්න')" 
+                    oninput="this.setCustomValidity('')">
+              <option value="">දිස්ත්‍රික්කය තෝරන්න</option>
+              <option>අනුරාධපුර</option>
+<option>පොළොන්නරුව</option>
+<option>මාතලේ</option>
+<option>මහනුවර</option>
+<option>නුවරඑළිය</option>
+<option>කෑගල්ල</option>
+<option>රත්නපුර</option>
+<option>බදුල්ල</option>
+<option>මොනරාගල</option>
+<option>අම්පාර</option>
+<option>ත්‍රිකුණාමලය</option>
+<option>මඩකලපුව</option>
+<option>කොළඹ</option>
+<option>ගම්පහ</option>
+<option>කළුතර</option>
+<option>යාපනය</option>
+<option>කිලිනොච්චි</option>
+<option>මන්නාරම</option>
+<option>මුලතිවු</option>
+<option>වවුනියාව</option>
+<option>කුරුණෑගල</option>
+<option>පුත්තලම</option>
+<option>මාතර</option>
+<option>ගාල්ල</option>
+<option>හම්බන්තොට</option>
+
+            </select>
+            <label for="location"><i class="bi bi-geo-alt me-2"></i>දිස්ත්‍රික්කය</label>
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="password" class="form-control" name="password" id="password"
+                   placeholder="මුරපදය" minlength="8" required
+                   oninvalid="this.setCustomValidity('මුරපදය අක්තපත්‍ර අංක 8ක් විය යුතුය')" 
+                   oninput="this.setCustomValidity('')">
+            <label for="password"><i class="bi bi-lock me-2"></i>මුරපදය</label>
+          </div>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="col-md-6">
+          <div class="form-floating">
+            <input type="password" class="form-control" name="confirmPassword" id="confirmPassword"
+                   placeholder="මුරපදය තහවුරු කරන්න" required
+                   oninvalid="this.setCustomValidity('කරුණාකර මුරපදය නැවත ඇතුළත් කරන්න')" 
+                   oninput="this.setCustomValidity('')">
+            <label for="confirmPassword"><i class="bi bi-shield-lock me-2"></i>මුරපදය තහවුරු කරන්න</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <div class="d-grid mt-4">
+        <button type="submit" class="btn btn-primary btn-lg">
+          <i class="bi bi-person-check me-2"></i>ලියාපදිංචි වන්න
+        </button>
+      </div>
+
+      <!-- Login Link -->
+      <p class="text-center mt-4">
+        දැනටමත් ගිණුමක් තිබේද? <a href="login_si.html" class="text-decoration-none">ඇතුල්වන්න</a>
+      </p>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Sinhala password match & phone check -->
+  <script>
+    document.getElementById('registrationForm').addEventListener('submit', function (e) {
+      const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirmPassword').value;
+      const phone = document.getElementById('phone').value;
+
+      if (password !== confirmPassword) {
+        e.preventDefault();
+        alert('මුරපද එකිනෙකට නොගැලපේ. කරුණාකර නැවත පුරවන්න.');
+      }
+
+      if (!/^\d{10}$/.test(phone)) {
+        e.preventDefault();
+        alert('දුරකථන අංකය ඉලක්කම් 10ක් විය යුතුය.');
+      }
+    });
+  </script>
+</body>
+</html>

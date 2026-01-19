@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Add Crop Details - Admin | Farmer Helps</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f3fcf5;
+    }
+
+    header {
+      background-color: #388e3c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+    }
+
+    nav {
+      background-color: #2e7d32;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      padding: 8px 14px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background-color: #66bb6a;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 30px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #2e7d32;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input[type="text"],
+    textarea,
+    input[type="file"] {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      padding: 12px;
+      background: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2e7d32;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 20px;
+      background: #e8f5e9;
+      color: #555;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Add Crop Details - Farmer Helps Admin
+</header>
+
+<nav>
+  <a href="adminDashboard.html"><i class="fas fa-home"></i> Dashboard</a>
+  <a href="crop-details.html"><i class="fas fa-seedling"></i> Add Crop</a>
+  <a href="manage-crops.php"><i class="fas fa-list"></i> View Crops</a>
+  <a href="logout.php"><i class="fas fa-sign-out-alt"></i> Logout</a>
+</nav>
+
+<div class="container">
+  <h2>🌿 Add New Crop</h2>
+  <form action="add-crop.php" method="POST" enctype="multipart/form-data">
+    <input type="text" name="crop_name" placeholder="Enter crop name" required />
+    
+    <input type="file" name="crop_image" accept="image/*" required />
+    <button type="submit">Save Crop</button>
+  </form>
+</div>
+
+<div class="footer">
+  &copy; 2025 Farmer Helps | Admin Panel
+</div>
+
+</body>
+</html>
